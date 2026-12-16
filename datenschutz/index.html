@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Datenschutz · PD Dr. med. Raphael R. Bruno</title>
+<meta name="description" content="Datenschutzerklärung der Website von PD Dr. med. Raphael R. Bruno, KardioPro Düsseldorf.">
+<link rel="canonical" href="https://drraphaelrbruno.de/datenschutz">
+<meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#FAF9F7">
+
+<link rel="icon" href="/assets/favicon/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="/assets/favicon/favicon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="/assets/favicon/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+/* Inter liegt hier, nicht bei Google. Wie auf der Hauptseite. */
+@font-face{font-family:'Inter';font-style:normal;font-weight:100 900;font-display:swap;
+  src:url('/assets/fonts/inter-latin-wght-normal.woff2') format('woff2-variations')}
+html{scroll-behavior:smooth}
+
+/* Navigationsleiste, Zeichen fuer Zeichen wie auf der Startseite. */
+:root{--nav-schub:translateY(0);--kopf-breite:auto;--nav-schatten:none;--nav-links:flex}
+[data-h="h0"]:hover{background:#FFFFFF !important;color:#14171A !important}
+.nur-breit-i{display:inline}
+.nur-schmal-i{display:none}
+
+  /* Wortmarke aus dem Entwurf: "PD DR. MED." ueber dem Namen. Als
+     echter Text statt als Bild, damit sie in Inter steht, bei jeder
+     Groesse scharf bleibt und vorgelesen werden kann. Die gelieferten
+     SVGs tragen keine Schriftangabe und waeren als Bild in der
+     Standardschrift des Browsers gelandet. */
+  .marke{flex:0 0 auto;display:flex;flex-direction:column;gap:3px;
+    line-height:1;white-space:nowrap}
+  .marke-oben{font-size:clamp(9.5px,.75vw,11px);font-weight:600;letter-spacing:.14em;
+    text-transform:uppercase;color:#5A5F64}
+  .marke-name{font-size:clamp(19px,1.9vw,29px);font-weight:600;letter-spacing:-.035em;
+    color:#14171A}
+  .marke:hover .marke-name{color:#5A5F64}
+
+.menue-knopf{display:none;flex:0 0 auto;flex-direction:column;justify-content:center;
+  gap:5px;width:38px;height:38px;padding:0 7px;border:0;background:none;cursor:pointer;
+  box-sizing:border-box}
+.menue-knopf span{display:block;height:2px;width:100%;background:#14171A;border-radius:2px;
+  transition:transform .25s,opacity .2s}
+header[data-menue="auf"] .menue-knopf span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+header[data-menue="auf"] .menue-knopf span:nth-child(2){opacity:0}
+header[data-menue="auf"] .menue-knopf span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+@media (max-width:759px){
+  .nur-breit-i{display:none}
+  .nur-schmal-i{display:inline}
+  header > div{flex-wrap:wrap;row-gap:0;gap:8px!important;
+    padding-left:16px!important;padding-right:10px!important}
+  .marke-name{font-size:17px!important}
+    .marke-oben{font-size:9px!important}
+  #nav-cta{padding:10px 13px!important;font-size:10px!important;letter-spacing:.06em!important}
+  .menue-knopf{width:34px!important;padding:0 5px!important;display:flex!important}
+  header nav{display:none!important}
+  header[data-menue="auf"] nav{display:flex!important;order:3;flex:1 0 100%!important;
+    flex-direction:column!important;align-items:flex-start!important;
+    justify-content:flex-start!important;height:auto!important;overflow:visible!important;
+    column-gap:0!important;row-gap:0;line-height:1.4!important;font-size:14px!important;
+    margin-top:12px;padding-top:6px;border-top:1px solid #E3E0DA}
+  header[data-menue="auf"] nav a{padding:12px 0;width:100%}
+}
+@media (max-width:359px){
+  header > div{gap:6px!important;padding-left:12px!important;padding-right:8px!important}
+  .marke-name{font-size:15px!important}
+    .marke-oben{font-size:8.5px!important}
+  #nav-cta{padding:10px 11px!important}
+}
+body{margin:0;font-family:'Inter',system-ui,sans-serif;background:#FAF9F7;color:#14171A;-webkit-font-smoothing:antialiased}
+a{color:#14171A;text-decoration:none}
+a:hover{color:#5A5F64}
+a:focus-visible{outline:2px solid #123540;outline-offset:3px;border-radius:20px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.h2:hover{color:#0E2A33 !important}
+.h3:hover{border-color:#123540 !important;color:#14171A !important}
+.h4:hover{border-color:#123540 !important;color:#14171A !important}
+.h5:hover{border-color:#123540 !important;color:#14171A !important}
+.h6:hover{border-color:#123540 !important;color:#14171A !important}
+.h7:hover{border-color:#123540 !important;color:#14171A !important}
+.h8:hover{border-color:#123540 !important;color:#14171A !important}
+.h9:hover{border-color:#123540 !important;color:#14171A !important}
+.h10:hover{border-color:#123540 !important;color:#14171A !important}
+.h11:hover{border-color:#123540 !important;color:#14171A !important}
+</style>
+</head>
+<body>
+<div style="font-family:'Inter',sans-serif;background:#FAF9F7;color:#14171A;min-height:100vh;display:flex;flex-direction:column">
+
+<header style="position:fixed;top:0;left:0;right:0;width:var(--kopf-breite);box-sizing:border-box;z-index:50;padding:16px clamp(12px,2.5vw,32px);pointer-events:none;transition:transform .45s cubic-bezier(.2,.7,.2,1);transform:var(--nav-schub)">
+  <div style="pointer-events:auto;max-width:1400px;margin:0 auto;background:#FFFFFF;border:1px solid #E3E0DA;border-radius:14px;box-shadow:var(--nav-schatten);padding:12px clamp(14px,3vw,40px) 12px clamp(18px,3vw,40px);display:flex;align-items:center;justify-content:space-between;gap:clamp(12px,3vw,40px);transition:box-shadow .3s">
+    <a href="/" class="marke" aria-label="PD Dr. med. Raphael R. Bruno"><span class="marke-oben">PD Dr. med.</span><span class="marke-name">Raphael R. Bruno</span></a>
+    <nav id="menue" style="flex:1 1 0;min-width:0;display:var(--nav-links);flex-wrap:wrap;justify-content:flex-end;column-gap:clamp(18px,2.4vw,34px);height:20px;overflow:hidden;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;line-height:20px">
+      <a href="/#podcast" style="white-space:nowrap">Podcast</a>
+      <a href="/#buch" style="white-space:nowrap">Buch</a>
+      <a href="/#ueber" style="white-space:nowrap">Über Dr. Bruno</a>
+      <a href="https://www.instagram.com/doktorbruno/" target="_blank" rel="noopener" style="white-space:nowrap">Instagram ↗</a>
+    </nav>
+    <a href="/#kontakt" style="flex:0 0 auto;white-space:nowrap;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:13px 22px;border-radius:999px;background:#123540;color:#FAF9F7;border:1px solid #14171A" data-h="h0" id="nav-cta"><span class="nur-breit-i">Kontakt aufnehmen</span><span class="nur-schmal-i">Kontakt</span></a>
+    <button type="button" id="menue-knopf" class="menue-knopf" aria-expanded="false" aria-controls="menue" aria-label="Menü öffnen"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<div style="height:clamp(84px,9vw,110px)"></div>
+
+<section data-screen-label="Intro" style="padding:clamp(56px,8vw,112px) clamp(20px,5vw,64px) clamp(24px,3vw,40px)">
+  <div style="max-width:860px;margin:0 auto;display:flex;flex-direction:column;gap:20px">
+    <h1 style="margin:0;font-weight:600;font-size:clamp(44px,6vw,88px);line-height:.95;letter-spacing:-.045em">Datenschutz</h1>
+    <p style="margin:0;font-size:clamp(17px,1.4vw,20px);line-height:1.6;color:#3A3F44;text-wrap:pretty">Wie diese Website mit Ihren Daten umgeht. <a href="#english" style="color:#123540">English version below.</a></p>
+  </div>
+</section>
+
+<main style="flex:1 0 auto;padding:0 clamp(20px,5vw,64px) clamp(48px,6vw,96px)">
+  <div style="max-width:860px;margin:0 auto">
+<section style="display:flex;flex-direction:column;gap:10px;padding:28px 0;border-top:1px solid #E3E0DA"><h2 style="margin:0;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#5A5F64">1. Datenschutz auf einen Blick</h2><p style="margin:0;font-size:16px;line-height:1.7;color:#3A3F44">Der Schutz Ihrer persönlichen Daten ist uns wichtig. Personenbezogene Daten sind alle Daten, mit denen Sie persönlich identifiziert werden können. Wir behandeln Ihre Daten vertraulich und entsprechend der gesetzlichen Datenschutzvorschriften, insbesondere der DSGVO, sowie dieser Datenschutzerklärung.</p></section>
+<section style="display:flex;flex-direction:column;gap:10px;padding:28px 0;border-top:1px solid #E3E0DA"><h2 style="margin:0;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#5A5F64">2. Verantwortliche Stelle</h2><p style="margin:0;font-size:16px;line-height:1.7;color:#3A3F44">PD Dr. med. Raphael R. Bruno<br>KardioPro – Privatpraxis für Innere Medizin und Kardiologie</p><p style="margin:0;font-size:16px;line-height:1.7;color:#3A3F44">Im Neuen Stahlhof<br>Breite Straße 69<br>40213 Düsseldorf</p><p style="margin:0;font-size:16px;line-height:1.7;color:#3A3F44">Telefon: 0176 83355785<br>E-Mail: <a href="mailto:praxis@kardio.pro">praxis@kardio.pro</a></p></section>
+<section style="display:flex;flex-direction:column;gap:10px;padding:28px 0;border-top:1px solid #E3E0DA"><h2 style="margin:0;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#5A5F64">Datenschutzbeauftragter</h2><p style="margin:0;font-size:16px;line-height:1.7;color:#3A3F44">Wir sind nicht verpflichtet, einen Datenschutzbeauftragten zu bestellen.</p></section>
+<section style="display:flex;flex-direction:column;gap:10px;padding:28px 0;border-top:1px solid #E3E0DA"><h2 style="margin:0;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#5A5F64">SSL- bzw. TLS-Verschlüsselung</h2><p style="margin:0;font-size:16px;line-height:1.7;color:#3A3F44">Diese Seite nutzt aus Sicherheitsgründen und zum Schutz der Übertragung vertraulicher Inhalte eine SSL- bzw. TLS-Verschlüsselung. Eine verschlüsselte Verbindung erkennen Sie an „https://“ in der Adresszeile Ihres Browsers.</p></section>
+<section style="display:flex;flex-direction:column;gap:10px;padding:28px 0;border-top:1px solid #E3E0DA"><h2 style="margin:0;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#5A5F64">Ihre Rechte</h2><p style="margin:0;font-size:16px;line-height:1.7;color:#3A3F44">Sie haben jederzeit das Recht auf unentgeltliche Auskunft über Herkunft, Empfänger und Zweck Ihrer gespeicherten personenbezogenen Daten. Sie haben außerdem ein Recht auf Berichtigung, Löschung, Einschränkung der Verarbeitung und Datenübertragbarkeit (Art. 15 bis 20 DSGVO).</p><p style="margin:0;font-size:16px;line-height:1.7;color:#3A3F44">Sie können sich außerdem bei einer Aufsichtsbehörde beschweren, zum Beispiel bei der Landesbeauftragten für Datenschutz und Informationsfreiheit Nordrhein-Westfalen, Kavalleriestraße 2–4, 40213 Düsseldorf, <a href="https://www.ldi.nrw.de" rel="noopener">www.ldi.nrw.de</a>.</p></section>
+<section style="display:flex;flex-direction:column;gap:10px;padding:28px 0;border-top:1px solid #E3E0DA"><h2 style="margin:0;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#5A5F64">Widerruf Ihrer Einwilligung</h2><p style="margin:0;font-size:16px;line-height:1.7;color:#3A3F44">Viele Datenverarbeitungsvorgänge sind nur mit Ihrer ausdrücklichen Einwilligung möglich (Art. 6 Abs. 1 lit. a DSGVO). Eine bereits erteilte Einwilligung können Sie jederzeit formlos per E-Mail widerrufen. Die Rechtmäßigkeit der bis zum Widerruf erfolgten Verarbeitung bleibt unberührt.</p></section>
+<section style="display:flex;flex-direction:column;gap:10px;padding:28px 0;border-top:1px solid #E3E0DA"><h2 style="margin:0;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#5A5F64">Widerspruchsrecht (Art. 21 DSGVO)</h2><p style="margin:0;font-size:16px;line-height:1.7;color:#3A3F44">Erfolgt die Verarbeitung auf Grundlage von Art. 6 Abs. 1 lit. e oder f DSGVO, können Sie aus Gründen, die sich aus Ihrer besonderen Situation ergeben, jederzeit Widerspruch einlegen. Gegen die Verarbeitung zum Zweck der Direktwerbung können Sie jederzeit widersprechen.</p></section>
+<section style="display:flex;flex-direction:column;gap:10px;padding:28px 0;border-top:1px solid #E3E0DA"><h2 style="margin:0;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#5A5F64">3. Hosting</h2><p style="margin:0;font-size:16px;line-height:1.7;color:#3A3F44">Diese Website wird von GitHub Pages (GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA) ausgeliefert. Beim Abruf erfasst GitHub technische Zugriffsdaten, insbesondere IP-Adresse, Browsertyp und Uhrzeit, und speichert sie in Server-Logdateien. Grundlage ist unser berechtigtes Interesse an einer sicheren und effizienten Bereitstellung (Art. 6 Abs. 1 lit. f DSGVO). Die Übermittlung in die USA erfolgt auf Grundlage der Standardvertragsklauseln der Europäischen Kommission.</p></section>
+<section style="display:flex;flex-direction:column;gap:10px;padding:28px 0;border-top:1px solid #E3E0DA"><h2 style="margin:0;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#5A5F64">Cookies</h2><p style="margin:0;font-size:16px;line-height:1.7;color:#3A3F44">Diese Website setzt keine Cookies und speichert nichts auf Ihrem Endgerät. Es werden weder Analyse- noch Werbedienste eingesetzt, und es sind keine Inhalte Dritter eingebettet. Eine Einwilligung nach § 25 Abs. 1 TDDDG ist daher nicht erforderlich.</p></section>
+<section style="display:flex;flex-direction:column;gap:10px;padding:28px 0;border-top:1px solid #E3E0DA"><h2 style="margin:0;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#5A5F64">Kontaktformular und E-Mail</h2><p style="margin:0;font-size:16px;line-height:1.7;color:#3A3F44">Wenn Sie uns über das Kontaktformular oder per E-Mail kontaktieren, werden Ihre Angaben (Name, E-Mail-Adresse, Anliegen, Nachricht) zur Bearbeitung Ihrer Anfrage gespeichert und verarbeitet. Grundlage ist Art. 6 Abs. 1 lit. b DSGVO bzw. unser berechtigtes Interesse an der Bearbeitung von Anfragen (Art. 6 Abs. 1 lit. f DSGVO).</p><p style="margin:0;font-size:16px;line-height:1.7;color:#3A3F44">Für die Übermittlung setzen wir Formspree (Formspree, Inc., USA) ein. Die Nachricht wird dort entgegengenommen und als E-Mail zugestellt; dabei werden die Daten in den USA verarbeitet.</p><p style="margin:0;font-size:16px;line-height:1.7;color:#3A3F44">Bitte übermitteln Sie über das Formular keine Gesundheitsdaten. Die Daten werden gelöscht, sobald der Zweck entfällt und keine gesetzlichen Aufbewahrungsfristen entgegenstehen.</p></section>
+<section style="display:flex;flex-direction:column;gap:10px;padding:28px 0;border-top:1px solid #E3E0DA"><h2 style="margin:0;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#5A5F64">Kontakt per WhatsApp oder Telefon</h2><p style="margin:0;font-size:16px;line-height:1.7;color:#3A3F44">Auf der Seite „International“ führen Schaltflächen zu WhatsApp, einem Dienst der WhatsApp Ireland Ltd. (Meta). Erst wenn Sie eine solche Schaltfläche antippen, öffnet sich WhatsApp; beim bloßen Aufruf der Seite werden keine Daten an WhatsApp übermittelt. Schreiben Sie uns dort, verarbeitet WhatsApp Ihre Daten nach seinen eigenen Datenschutzbestimmungen, was eine Übermittlung in die USA einschließen kann.</p><p style="margin:0;font-size:16px;line-height:1.7;color:#3A3F44">Wenn Sie uns per WhatsApp oder Telefon kontaktieren, verarbeiten wir Ihre Angaben, um Ihre Anfrage zu beantworten und Ihren Termin abzustimmen (Art. 6 Abs. 1 lit. b DSGVO; für Gesundheitsangaben Art. 9 Abs. 2 lit. h DSGVO). Ausführliche medizinische Unterlagen senden Sie bitte per E-Mail oder bringen Sie zum Termin mit, nicht per WhatsApp.</p></section>
+<section style="display:flex;flex-direction:column;gap:10px;padding:28px 0;border-top:1px solid #E3E0DA"><h2 style="margin:0;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#5A5F64">Newsletter und Buch-Warteliste</h2><p style="margin:0;font-size:16px;line-height:1.7;color:#3A3F44">Für den Newsletter und die Warteliste zum Buch verarbeiten wir Ihre E-Mail-Adresse auf Grundlage Ihrer Einwilligung (Art. 6 Abs. 1 lit. a DSGVO) im Double-Opt-in-Verfahren. Bis Sie die Anmeldung über den Link in der ersten E-Mail bestätigen, wird die Adresse nicht in den Verteiler aufgenommen.</p><p style="margin:0;font-size:16px;line-height:1.7;color:#3A3F44">Versanddienstleister ist Brevo (Sendinblue GmbH, Köpenicker Straße 126, 10179 Berlin, für die Brevo SAS, Frankreich). Die Verarbeitung findet auf Servern innerhalb der Europäischen Union statt.</p><p style="margin:0;font-size:16px;line-height:1.7;color:#3A3F44">Sie können sich jederzeit über den Abmeldelink in jeder E-Mail abmelden. Die Rechtmäßigkeit der bis zum Widerruf erfolgten Verarbeitung bleibt unberührt.</p></section>
+<section style="display:flex;flex-direction:column;gap:10px;padding:28px 0;border-top:1px solid #E3E0DA"><h2 style="margin:0;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#5A5F64">Ärztliche Unterlagen</h2><p style="margin:0;font-size:16px;line-height:1.7;color:#3A3F44">Befunde und Berichte aus Ihrer Untersuchung unterliegen der ärztlichen Schweigepflicht und werden in der Patientenakte der Praxis gespeichert. Ohne Ihre schriftliche Einwilligung wird nichts weitergegeben, es sei denn, ein Gesetz verpflichtet dazu.</p></section>
+<section style="display:flex;flex-direction:column;gap:10px;padding:28px 0;border-top:1px solid #E3E0DA"><h2 style="margin:0;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#5A5F64">Schriftarten</h2><p style="margin:0;font-size:16px;line-height:1.7;color:#3A3F44">Zur einheitlichen Darstellung nutzen wir die Schriftart Inter, auf der Seite „International“ außerdem Manrope und Libre Caslon. Alle Schriftdateien werden von dieser Website selbst ausgeliefert. Es wird keine Verbindung zu Servern von Google hergestellt und es werden keine Daten an Google übermittelt.</p></section>
+<section style="display:flex;flex-direction:column;gap:10px;padding:28px 0;border-top:1px solid #E3E0DA"><h2 style="margin:0;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#5A5F64">Links zu Spotify, YouTube und Instagram</h2><p style="margin:0;font-size:16px;line-height:1.7;color:#3A3F44">Diese Website verlinkt auf unsere Angebote bei Spotify, YouTube und Instagram. Inhalte dieser Dienste werden nicht eingebettet, und beim bloßen Aufruf dieser Seite werden keine Daten an sie übermittelt. Erst wenn Sie einen Link anklicken, verlassen Sie diese Website und es gelten die Datenschutzbestimmungen des jeweiligen Anbieters.</p></section>
+<section style="display:flex;flex-direction:column;gap:10px;padding:28px 0;border-top:1px solid #E3E0DA"><h2 style="margin:0;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#5A5F64">Stand</h2><p style="margin:0;font-size:16px;line-height:1.7;color:#3A3F44">Dezember 2026</p></section>
+    <section id="english" lang="en" style="margin-top:clamp(40px,5vw,64px);padding-top:clamp(32px,4vw,48px);border-top:2px solid #14171A;display:flex;flex-direction:column">
+      <h2 style="margin:0 0 8px;font-weight:600;font-size:clamp(30px,3.6vw,44px);line-height:1.05;letter-spacing:-.035em">Privacy policy</h2>
+<section style="display:flex;flex-direction:column;gap:10px;padding:28px 0;border-top:1px solid #E3E0DA"><h2 style="margin:0;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#5A5F64">Controller</h2><p style="margin:0;font-size:16px;line-height:1.7;color:#3A3F44">PD Dr. med. Raphael R. Bruno<br>KardioPro – Private practice for internal medicine and cardiology<br>Im Neuen Stahlhof · Breite Straße 69, 40213 Düsseldorf, Germany<br>Email <a href="mailto:praxis@kardio.pro">praxis@kardio.pro</a> · Phone +49 176 83355785</p></section>
+<section style="display:flex;flex-direction:column;gap:10px;padding:28px 0;border-top:1px solid #E3E0DA"><h2 style="margin:0;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#5A5F64">What this website does, and does not do</h2><p style="margin:0;font-size:16px;line-height:1.7;color:#3A3F44">This website sets no cookies, uses no analytics or tracking tools and shows no advertising. Fonts are delivered by this website itself, not by third parties. No content from other services is embedded.</p></section>
+<section style="display:flex;flex-direction:column;gap:10px;padding:28px 0;border-top:1px solid #E3E0DA"><h2 style="margin:0;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#5A5F64">Hosting and server log files</h2><p style="margin:0;font-size:16px;line-height:1.7;color:#3A3F44">This website is delivered by GitHub Pages (GitHub, Inc., USA). When you open it, GitHub records technical data that your browser sends, such as IP address, browser type and time, in server log files. This is necessary to deliver the website securely (Art. 6 (1) (f) GDPR). Transfers to the United States are based on the European Commission’s standard contractual clauses.</p></section>
+<section style="display:flex;flex-direction:column;gap:10px;padding:28px 0;border-top:1px solid #E3E0DA"><h2 style="margin:0;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#5A5F64">Contact by WhatsApp, phone, email or contact form</h2><p style="margin:0;font-size:16px;line-height:1.7;color:#3A3F44">If you contact us, we process the information you send in order to answer and to arrange your appointment (Art. 6 (1) (b) GDPR; for health information Art. 9 (2) (h) GDPR). The WhatsApp buttons open WhatsApp, a service of WhatsApp Ireland Ltd. (Meta). When you write to us there, WhatsApp processes your data under its own privacy policy, which may include transfers to the United States. Please send detailed medical documents by email or bring them to your appointment rather than by WhatsApp.</p><p style="margin:0;font-size:16px;line-height:1.7;color:#3A3F44">The contact form on the German homepage is delivered by Formspree, Inc. (USA). The newsletter and the book waiting list use Brevo, with processing inside the European Union, and only after you confirm your address (double opt-in).</p></section>
+<section style="display:flex;flex-direction:column;gap:10px;padding:28px 0;border-top:1px solid #E3E0DA"><h2 style="margin:0;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#5A5F64">Medical data</h2><p style="margin:0;font-size:16px;line-height:1.7;color:#3A3F44">Findings and reports from your examination are handled under medical confidentiality and stored in the practice’s medical records. Nothing is passed on without your written consent, unless required by law.</p></section>
+<section style="display:flex;flex-direction:column;gap:10px;padding:28px 0;border-top:1px solid #E3E0DA"><h2 style="margin:0;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#5A5F64">Your rights</h2><p style="margin:0;font-size:16px;line-height:1.7;color:#3A3F44">You have the right to access, rectification, erasure, restriction of processing, data portability and objection (Art. 15–21 GDPR). Please write to the address above.</p><p style="margin:0;font-size:16px;line-height:1.7;color:#3A3F44">You may also complain to a supervisory authority, for example: Landesbeauftragte für Datenschutz und Informationsfreiheit Nordrhein-Westfalen, Kavalleriestraße 2–4, 40213 Düsseldorf, Germany · <a href="https://www.ldi.nrw.de" rel="noopener">www.ldi.nrw.de</a></p></section>
+<section style="display:flex;flex-direction:column;gap:10px;padding:28px 0;border-top:1px solid #E3E0DA"><h2 style="margin:0;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#5A5F64">Last updated</h2><p style="margin:0;font-size:16px;line-height:1.7;color:#3A3F44">December 2026. The German version above is authoritative.</p></section>
+    </section>
+  </div>
+</main>
+
+<footer style="border-top:1px solid #E3E0DA">
+  <div style="max-width:1240px;margin:0 auto;padding:32px clamp(20px,5vw,64px);display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;font-size:13px;color:#5A5F64">
+    <a href="/" style="color:#5A5F64">PD Dr. med. Raphael R. Bruno</a>
+    <div style="display:flex;gap:28px;flex-wrap:wrap">
+      <a href="/impressum" style="color:#5A5F64">Impressum</a>
+      <a href="/datenschutz" style="color:#5A5F64">Datenschutz</a>
+    </div>
+  </div>
+</footer>
+
+</div>
+<script>
+(function () {
+  'use strict';
+  var wurzel = document.documentElement, letztes = window.scrollY,
+      versteckt = false, geschattet = false;
+
+  /* Eine feste Leiste misst sich am Fenster, der Inhalt am Dokument.
+     Wo eine Scrollleiste Platz wegnimmt, liegen beide auseinander.
+     Deshalb bekommt die Leiste die Inhaltsbreite. */
+  function leisteAusrichten() {
+    wurzel.style.setProperty('--kopf-breite', wurzel.clientWidth + 'px');
+  }
+  leisteAusrichten();
+  window.addEventListener('resize', leisteAusrichten);
+  window.addEventListener('load', leisteAusrichten);
+
+  window.addEventListener('scroll', function () {
+    var y = window.scrollY, dy = y - letztes;
+    if (Math.abs(dy) < 6) return;
+    var v = dy > 0 && y > 120, s = y > 20;
+    if (v !== versteckt) {
+      versteckt = v;
+      wurzel.style.setProperty('--nav-schub', v ? 'translateY(-130%)' : 'translateY(0)');
+    }
+    if (s !== geschattet) {
+      geschattet = s;
+      wurzel.style.setProperty('--nav-schatten', s ? '0 8px 30px rgba(20,23,26,.08)' : 'none');
+    }
+    letztes = y;
+  }, { passive: true });
+
+  var kopf = document.querySelector('header'),
+      menueKnopf = document.getElementById('menue-knopf'),
+      menue = document.getElementById('menue');
+  function menueZu() {
+    kopf.removeAttribute('data-menue');
+    menueKnopf.setAttribute('aria-expanded', 'false');
+    menueKnopf.setAttribute('aria-label', 'Menü öffnen');
+  }
+  if (menueKnopf) {
+    menueKnopf.addEventListener('click', function () {
+      if (kopf.getAttribute('data-menue') === 'auf') { menueZu(); return; }
+      kopf.setAttribute('data-menue', 'auf');
+      menueKnopf.setAttribute('aria-expanded', 'true');
+      menueKnopf.setAttribute('aria-label', 'Menü schließen');
+    });
+    menue.addEventListener('click', function (e) { if (e.target.closest('a')) menueZu(); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') menueZu(); });
+  }
+})();
+</script>
+</body>
+</html>
